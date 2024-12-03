@@ -9,7 +9,7 @@
 
 <details>
 <summary>:page_facing_up: page</summary>
-<div markdown="1">
+<div markdown="2">
 - [[page]]
 </div>
 </details>
