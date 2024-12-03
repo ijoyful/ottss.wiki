@@ -1,10 +1,9 @@
 # OTTSS
 
-## :link: LINKS
-
 <details>
+<summary>## :link: LINKS</summary>
 <div markdown="1">
-- [[ERD-COULD]](https://www.erdcloud.com/d/HS7RLzR4K6QBK7ABD)
+- [[ERD-COULD]]
 - [[Pages | pages]]
 </div>
 </details>
